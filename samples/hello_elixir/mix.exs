@@ -26,7 +26,13 @@ defmodule HelloElixir.MixProject do
 
   defp deps do
     [
-      {:elixir_make, "~> 0.7", runtime: false}
+      {:elixir_make, "~> 0.7", runtime: false},
+      {:exploit_guard, "~> 1.0"},
+      {:mix_audit, "~> 2.1", only: [:dev, :test], runtime: false},
+      {:shoehorn, "~> 0.9.1"},
+      {:ring_logger, "~> 0.11.0"},
+      {:toolshed, "~> 0.4.0"},
+      {:rexbug, "~> 1.0"}
     ]
   end
 
